@@ -241,5 +241,19 @@
   "dev": "gateway",
   "desc": "v3.0 + columnas sd_cnt (veces que el firmware corrio su rutina de apagado) y sd_age (segundos desde la ultima, -1 = nunca). 111 campos por fila y 112 columnas de CSV. Requiere el paquete v11 del controlador. NUEVO, sin probar en el vehiculo; si algo falla, reinstala el v3.0. Instalalo en el NANOLOG.",
   "custom": true
+ },
+ {
+  "name": "Controlador: Kelly KAC-8080I (VOPM) v12 (SIN TERMINAR, NO USAR)",
+  "file": "imu-rev-v12.vescpkg",
+  "dev": "controller",
+  "desc": "EXPERIMENTAL / SIN TERMINAR: el codigo del display Kelly nunca llego a funcionar bien y tarda mucho en arrancar. NO lo instales para uso normal; usa el v13. Se conserva solo para retomar el Kelly mas adelante. Contenido: v11 + emisor para el display Kelly KAC-8080I de 5 pulgadas por CAN (J1939, tramas 0x10F8109A y 0x10F8108D a 20 Hz), SIN verificar contra el display. Si lo instalaste, reinstala el v13 o el v11. Instalalo en el CONTROLADOR solo para pruebas del Kelly.",
+  "custom": true
+ },
+ {
+  "name": "Controlador: Crucero automatico (VOPM) v13 NUEVO",
+  "file": "imu-rev-v13.vescpkg",
+  "dev": "controller",
+  "desc": "Basado en el v11 (SIN el Kelly del v12). Anade CRUCERO AUTOMATICO que se activa desde la app: manten el acelerador en la velocidad que quieras, activa el crucero en el tablero y suelta el acelerador; el vehiculo mantiene esa velocidad con el control nativo del firmware (PID de velocidad). Se apaga solo al tocar el acelerador, frenar, poner reversa o ante cualquier fallo; rearmar es siempre manual. Solo arma por encima de una velocidad minima. REQUISITOS en el controlador: el app ADC debe estar en un modo de control por CORRIENTE con botones habilitados, y la app conectada a ESTE controlador. Conserva todo el registro del v11 (mismo Nanolog v3.1). NUEVO, sin probar en el vehiculo; si algo falla reinstala el v11. Instalalo en el CONTROLADOR.",
+  "custom": true
  }
 ]
