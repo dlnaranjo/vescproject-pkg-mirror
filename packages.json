@@ -257,10 +257,10 @@
   "custom": true
  },
  {
-  "name": "Controlador: Crucero automatico (VOPM) v14 DEBUG NUEVO",
-  "file": "imu-rev-v14.vescpkg",
+  "name": "Controlador: Crucero automatico (VOPM) v15 DEBUG",
+  "file": "imu-rev-v15.vescpkg",
   "dev": "controller",
-  "desc": "Igual que el v13 pero con dos cambios para depurar el crucero. 1) ARREGLO: reafirma el boton de crucero y reinicia el timeout del motor en CADA ciclo; en firmware 6.05+ un override de una sola vez se caia al poco de activar (doc oficial de VESC, nota de app-adc-detach). 2) DIAGNOSTICO: informa a la app POR QUE el crucero engancha o se suelta (velocidad-baja, freno, reversa, fallo, acelerador) y envia una linea CCDIAG con armado, erpm, acelerador, freno y fallo. Pensado para probar con la RUEDA EN EL AIRE. Mismos requisitos y registro que el v13. Instalalo en el CONTROLADOR; si algo va mal reinstala el v13 o el v11.",
+  "desc": "Crucero por el boton nativo del firmware. ARREGLO v15: reafirma el override a 100 Hz en un hilo propio (en firmware 6.05+ un override de una sola vez se caia al poco de activar; la FAQ de VESC Labs usa justo 100 Hz). La app dice POR VOZ por que el crucero engancha o se suelta y envia CCDIAG para probar con la RUEDA EN EL AIRE. Instalalo en el CONTROLADOR; si algo va mal reinstala el v11.",
   "custom": true
  }
 ]
