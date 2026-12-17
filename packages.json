@@ -255,5 +255,12 @@
   "dev": "controller",
   "desc": "Basado en el v11 (SIN el Kelly del v12). Anade CRUCERO AUTOMATICO que se activa desde la app: manten el acelerador en la velocidad que quieras, activa el crucero en el tablero y suelta el acelerador; el vehiculo mantiene esa velocidad con el control nativo del firmware (PID de velocidad). Se apaga solo al tocar el acelerador, frenar, poner reversa o ante cualquier fallo; rearmar es siempre manual. Solo arma por encima de una velocidad minima. REQUISITOS en el controlador: el app ADC debe estar en un modo de control por CORRIENTE con botones habilitados, y la app conectada a ESTE controlador. Conserva todo el registro del v11 (mismo Nanolog v3.1). NUEVO, sin probar en el vehiculo; si algo falla reinstala el v11. Instalalo en el CONTROLADOR.",
   "custom": true
+ },
+ {
+  "name": "Controlador: Crucero automatico (VOPM) v14 DEBUG NUEVO",
+  "file": "imu-rev-v14.vescpkg",
+  "dev": "controller",
+  "desc": "Igual que el v13 pero con dos cambios para depurar el crucero. 1) ARREGLO: reafirma el boton de crucero y reinicia el timeout del motor en CADA ciclo; en firmware 6.05+ un override de una sola vez se caia al poco de activar (doc oficial de VESC, nota de app-adc-detach). 2) DIAGNOSTICO: informa a la app POR QUE el crucero engancha o se suelta (velocidad-baja, freno, reversa, fallo, acelerador) y envia una linea CCDIAG con armado, erpm, acelerador, freno y fallo. Pensado para probar con la RUEDA EN EL AIRE. Mismos requisitos y registro que el v13. Instalalo en el CONTROLADOR; si algo va mal reinstala el v13 o el v11.",
+  "custom": true
  }
 ]
