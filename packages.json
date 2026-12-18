@@ -257,10 +257,10 @@
   "custom": true
  },
  {
-  "name": "Controlador: Crucero automatico (VOPM) v15 DEBUG",
-  "file": "imu-rev-v15.vescpkg",
+  "name": "Controlador: Crucero automatico (VOPM) v16 DEBUG BANCO",
+  "file": "imu-rev-v16.vescpkg",
   "dev": "controller",
-  "desc": "Crucero por el boton nativo del firmware. ARREGLO v15: reafirma el override a 100 Hz en un hilo propio (en firmware 6.05+ un override de una sola vez se caia al poco de activar; la FAQ de VESC Labs usa justo 100 Hz). La app dice POR VOZ por que el crucero engancha o se suelta y envia CCDIAG para probar con la RUEDA EN EL AIRE. Instalalo en el CONTROLADOR; si algo va mal reinstala el v11.",
+  "desc": "v16 para depurar con la RUEDA EN EL AIRE. Baja el minimo de velocidad a 100 erpm para enganchar en el aire, y DICE POR VOZ si el detach y el override entraron de verdad (en firmware viejo no existen y fallan en silencio). Requiere Monitor 0.37+. Para rodar de verdad vuelve al v15.",
   "custom": true
  }
 ]
