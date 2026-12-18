@@ -262,5 +262,12 @@
   "dev": "controller",
   "desc": "v16 para depurar con la RUEDA EN EL AIRE. Baja el minimo de velocidad a 100 erpm para enganchar en el aire, y DICE POR VOZ si el detach y el override entraron de verdad (en firmware viejo no existen y fallan en silencio). Requiere Monitor 0.37+. Para rodar de verdad vuelve al v15.",
   "custom": true
+ },
+ {
+  "name": "Controlador: Crucero automatico (VOPM) v18 - crucero por via reversa",
+  "file": "imu-rev-v18.vescpkg",
+  "dev": "controller",
+  "desc": "v16 + arreglo: el estado del crucero se reporta a la app por la MISMA via que la reversa, para que el interruptor del crucero se HABILITE al conectarte por el Nanolog (antes quedaba en No disponible). Solo lectura, no toca config ni firmware. Requiere Monitor 0.37+.",
+  "custom": true
  }
 ]
