@@ -269,5 +269,12 @@
   "dev": "controller",
   "desc": "v16 + arreglo: el estado del crucero se reporta a la app por la MISMA via que la reversa, para que el interruptor del crucero se HABILITE al conectarte por el Nanolog (antes quedaba en No disponible). Solo lectura, no toca config ni firmware. Requiere Monitor 0.37+.",
   "custom": true
+ },
+ {
+  "name": "Controlador: DIAGNOSTICO 3 A (RUEDA EN EL AIRE) v19",
+  "file": "imu-rev-v19.vescpkg",
+  "dev": "controller",
+  "desc": "PRUEBA de banco. El toggle del crucero inyecta 3 A fijos al motor por 3 s maximo, con la RUEDA EN EL AIRE, para ver si el comando llega al controlador y si un override mueve el motor. Para por freno, acelerador, reversa, fallo, 3 s o apagar. set-current es RAM, se borra al reiniciar (no brickea). NO es para rodar; luego vuelve al v18.",
+  "custom": true
  }
 ]
