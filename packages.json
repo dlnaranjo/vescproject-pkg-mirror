@@ -276,5 +276,12 @@
   "dev": "controller",
   "desc": "PRUEBA de banco. El toggle del crucero inyecta 3 A fijos al motor por 3 s maximo, con la RUEDA EN EL AIRE, para ver si el comando llega al controlador y si un override mueve el motor. Para por freno, acelerador, reversa, fallo, 3 s o apagar. set-current es RAM, se borra al reiniciar (no brickea). NO es para rodar; luego vuelve al v18.",
   "custom": true
+ },
+ {
+  "name": "Controlador: DIAGNOSTICO freno crudo 3 A v20",
+  "file": "imu-rev-v20.vescpkg",
+  "dev": "controller",
+  "desc": "PRUEBA de banco, RUEDA EN EL AIRE. Como el v19 (inyecta 3 A por 3 s) pero ARREGLA por que el crucero se apagaba solo en todas las versiones: ahora lee el freno por VOLTAJE CRUDO (get-adc) igual que el Tablero, no por el valor decodificado que en tu ADC2 salia siempre 'pisado'. Al activar DICE POR VOZ crudo vs decodificado, fallo, reversa y erpm; una sola activacion revela la causa. set-current es RAM, se borra al reiniciar (no brickea). Luego vuelve al v18.",
+  "custom": true
  }
 ]
