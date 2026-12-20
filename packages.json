@@ -283,5 +283,12 @@
   "dev": "controller",
   "desc": "PRUEBA de banco, RUEDA EN EL AIRE. Como el v19 (inyecta 3 A por 3 s) pero ARREGLA por que el crucero se apagaba solo en todas las versiones: ahora lee el freno por VOLTAJE CRUDO (get-adc) igual que el Tablero, no por el valor decodificado que en tu ADC2 salia siempre 'pisado'. Al activar DICE POR VOZ crudo vs decodificado, fallo, reversa y erpm; una sola activacion revela la causa. set-current es RAM, se borra al reiniciar (no brickea). Luego vuelve al v18.",
   "custom": true
+ },
+ {
+  "name": "Controlador: Crucero automatico (VOPM) v21 - freno crudo",
+  "file": "imu-rev-v21.vescpkg",
+  "dev": "controller",
+  "desc": "Crucero REAL (mantiene la velocidad con el PID del firmware), ya con el ARREGLO del freno del v20: lee el freno por VOLTAJE CRUDO (get-adc) igual que el Tablero, por eso ahora NO se apaga solo como pasaba en v13-v18. Rueda a la velocidad que quieras, activa el crucero y suelta el acelerador. Arma por encima de 100 erpm (DEBUG; sube a 800 para rodar normal). Se apaga al acelerar, frenar, poner reversa o ante un fallo; rearmar es siempre manual. Al activar DICE POR VOZ el freno crudo vs decodificado, fallo y reversa. Override en RAM, revierte al reiniciar (no brickea). Requiere Monitor 0.37+.",
+  "custom": true
  }
 ]
