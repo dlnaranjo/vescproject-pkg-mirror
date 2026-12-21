@@ -292,10 +292,10 @@
   "custom": true
  },
  {
-  "name": "Controlador: PRUEBA DE GIRO lazo abierto (VOPM)",
-  "file": "spintest.vescpkg",
+  "name": "Controlador: PRUEBA DE GIRO v2 rampa (VOPM)",
+  "file": "spintest2.vescpkg",
   "dev": "controller",
-  "desc": "PRUEBA de banco, RUEDA EN EL AIRE. Al instalarlo, a los 2 s gira el motor en LAZO ABIERTO (foc-openloop) a ~1000 erpm con 8 A por 4 s y luego para. Sirve para confirmar que el script SI puede mover el motor. No es para rodar; luego vuelve al v21.",
+  "desc": "PRUEBA de banco, RUEDA EN EL AIRE. Lazo abierto con RAMPA (sube de 0 a 1000 erpm en 2.5 s) y 20 A para que el motor GIRE de verdad (la v1 solo zumbaba por arrancar de golpe). No es para rodar; luego vuelve al v21.",
   "custom": true
  }
 ]
