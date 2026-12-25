@@ -290,5 +290,12 @@
   "dev": "controller",
   "desc": "Crucero REAL (mantiene la velocidad con el PID del firmware), ya con el ARREGLO del freno del v20: lee el freno por VOLTAJE CRUDO (get-adc) igual que el Tablero, por eso ahora NO se apaga solo como pasaba en v13-v18. Rueda a la velocidad que quieras, activa el crucero y suelta el acelerador. Arma por encima de 100 erpm (DEBUG; sube a 800 para rodar normal). Se apaga al acelerar, frenar, poner reversa o ante un fallo; rearmar es siempre manual. Al activar DICE POR VOZ el freno crudo vs decodificado, fallo y reversa. Override en RAM, revierte al reiniciar (no brickea). Requiere Monitor 0.37+.",
   "custom": true
+ },
+ {
+  "name": "Controlador: Crucero automatico (VOPM) v22 - arreglo de carga (const a flash)",
+  "file": "imu-rev-v22.vescpkg",
+  "dev": "controller",
+  "desc": "v21 (crucero real que mantiene la velocidad) + ARREGLO de carga: el paquete se quedaba SIN MEMORIA al cargar y el motor del crucero (cc-tick) nunca arrancaba, por eso en v13-v21 el crucero no enganchaba ni decia nada. Ahora las funciones grandes van a FLASH (const-start/const-end) y liberan la RAM. Mismo comportamiento del v21: rueda, activa el crucero y suelta el acelerador; se apaga al acelerar, frenar, reversa o fallo; rearmar es manual. Override en RAM, no toca firmware ni escribe config. Requiere Monitor 0.37+. SIN probar aun en hardware.",
+  "custom": true
  }
 ]
