@@ -297,5 +297,12 @@
   "dev": "controller",
   "desc": "v21 (crucero real que mantiene la velocidad) + ARREGLO de carga: el paquete se quedaba SIN MEMORIA al cargar y el motor del crucero (cc-tick) nunca arrancaba, por eso en v13-v21 el crucero no enganchaba ni decia nada. Ahora las funciones grandes van a FLASH (const-start/const-end) y liberan la RAM. Mismo comportamiento del v21: rueda, activa el crucero y suelta el acelerador; se apaga al acelerar, frenar, reversa o fallo; rearmar es manual. Override en RAM, no toca firmware ni escribe config. Requiere Monitor 0.37+. SIN probar aun en hardware.",
   "custom": true
+ },
+ {
+  "name": "Controlador: Crucero + Reversa + Parada (VOPM) v23",
+  "file": "imu-rev-v23.vescpkg",
+  "dev": "controller",
+  "desc": "v22 (crucero real) + NUEVO: reversa y parada (kill) por software desde el Tablero. La reversa presiona el boton de marcha atras; la parada corta el motor (rueda libre, sin frenar, sin corriente de retencion) e ignora el acelerador fisico. Las dos quedan ENGANCHADAS hasta que las apagues o reinicies. Al activar la parada se apagan crucero y reversa; el kill fisico (ADC2) y el freno siguen aparte. Override en RAM, revierte al reiniciar (no brickea). Al activar la parada DICE POR VOZ erpm/acelerador/corriente para comprobar en banco que corta. Requiere Monitor/Tablero 0.44+ (Tablero 1.17).",
+  "custom": true
  }
 ]
